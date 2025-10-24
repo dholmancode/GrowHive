@@ -1,2 +1,17 @@
-node_modules/
+# Ignore Docker volumes
+db_data/
+wordpress/wp-content/uploads/
+
+# Ignore system files
 .DS_Store
+
+# Ignore WordPress core cache & logs
+wordpress/wp-content/cache/
+wordpress/wp-content/debug.log
+
+# Ignore node and build stuff (if using)
+node_modules/
+dist/
+
+# Ignore composer vendor (if ever used)
+vendor/
